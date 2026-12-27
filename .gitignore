@@ -1,0 +1,19 @@
+# Instagram planning notes, drafts and client information stay on this computer
+private/
+
+# Secrets
+.env
+.env.*
+
+# Large source and video files (GitHub rejects files over 100 MB)
+*.mov
+*.mp4
+*.psd
+
+# System and tooling
+.DS_Store
+node_modules/
+dist/
+
+# Finished reels that are small enough to publish
+!projects/**/*-reel.mp4
