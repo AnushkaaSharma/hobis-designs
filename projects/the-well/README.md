@@ -1,8 +1,10 @@
 # The Well
 
-Logo and website for a community church in Sarnia, Ontario.
+A modern website and logo for The Well, a church in Sarnia, Ontario, designed with first-time visitors in mind.
 
 **Live site:** [thewellsarnia.ca](https://thewellsarnia.ca)
+
+<img src="images/showcase-1.png" alt="The Well website on two floating phones" width="640">
 
 ## Logo
 
@@ -17,6 +19,14 @@ The mark brings together an arch, flowing water and a cross.
 The homepage opens with a welcome and leads to one clear next step: planning a visit.
 
 [Watch the full reel](the-well-reel.mp4)
+
+### On mobile
+
+<img src="images/showcase-2.png" alt="Three phones showing the values, welcome and first visit sections" width="640">
+
+### The full homepage
+
+<img src="images/showcase-3.png" alt="The full desktop homepage shown in two panels" width="640">
 
 ## Colour and type
 

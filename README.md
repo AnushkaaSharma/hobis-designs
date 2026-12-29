@@ -6,6 +6,6 @@ Websites, branding and illustration by Anushka Sharma.
 
 ### [The Well](projects/the-well/)
 
-Logo and website for a community church in Sarnia, Ontario.
+A modern website and logo for a church in Sarnia, Ontario, designed with first-time visitors in mind.
 
-<a href="projects/the-well/"><img src="projects/the-well/images/logo.png" alt="The Well logo on cream, gold and navy" width="420"></a>
+<a href="projects/the-well/"><img src="projects/the-well/images/showcase-1.png" alt="The Well website on two floating phones" width="480"></a>
